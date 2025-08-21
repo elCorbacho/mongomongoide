@@ -112,4 +112,4 @@ Aplicación Laravel + MongoDB
 ---
 
 ## 👤 Autor
-- Tu nombre o equipo
+- ANDRES CORBACHO - JESUS FLORES
