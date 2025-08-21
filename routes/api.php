@@ -12,3 +12,5 @@ Route::get('/animes', [AnimeController::class, 'index']);
 Route::post('/animes', [AnimeController::class, 'store']);
 Route::patch('/animes/{id}', [AnimeController::class, 'update']);
 Route::delete('/animes/{id}', [AnimeController::class, 'destroy']); 
+
+Route::get('/animes/{id}', [AnimeController::class, 'show']);

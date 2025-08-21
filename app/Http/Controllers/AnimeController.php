@@ -95,4 +95,21 @@ class AnimeController extends Controller
             'message' => 'Anime deleted successfully'
         ], 200);
     }
+
+    public function show($id)
+    {
+        $anime = Anime::find($id);
+
+        if (!$anime) {
+            return response()->json([
+                'status' => 'error',
+                'message' => 'Anime not found'
+            ], 404);
+        }
+
+        return response()->json([
+            'status' => 'success',
+            'data' => $anime
+        ], 200);
+    }
 }
